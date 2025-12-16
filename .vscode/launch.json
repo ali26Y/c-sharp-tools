@@ -21,6 +21,12 @@
       "command": "dotnet run lists.cs",
       "request": "launch",
       "type": "node-terminal"
+    },
+    {
+      "name": "Run TodoApi",
+      "command": "cd TodoApi && dotnet run",
+      "request": "launch",
+      "type": "node-terminal"
     }
   ]
 }
